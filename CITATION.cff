@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "OpenCEA Biophysics Kernel"
+message: "If you use OpenCEA Biophysics in academic research, greenhouse HVAC modeling, or controlled-environment agriculture simulations, please cite it using these metadata."
+type: software
+version: "2.1.0"
+date-released: "2026-12-03"
+license: MIT
+url: "https://inwoovation.com/tools/"
+repository-code: "https://github.com/vmffkxhs2362-svg/opencea-biophysics"
+authors:
+  - family-names: "Hwang"
+    given-names: "Inwoo"
+    affiliation: "Inwoovation Lab"
+abstract: >-
+  Zero-dependency Python 3.10+ and JavaScript (UMD) deterministic biophysical calculation
+  kernel for commercial greenhouse and controlled-environment agriculture (CEA) engineering,
+  covering Tetens leaf-to-air VPD, DLI photon fluence, DIN V 18599/NEN 3859 heating load,
+  CO2 canopy mass balance, stock-tank EC fertigation dilution, horticultural LED efficacy,
+  semi-closed ATU Mollier h-x latent heat recovery, and stratified hot-water buffer tank
+  Richardson stability.
+keywords:
+  - controlled-environment-agriculture
+  - greenhouse-engineering
+  - biophysics
+  - vapor-pressure-deficit
+  - daily-light-integral
+  - mollier-psychrometrics
+  - stratified-thermal-storage
+  - richardson-number
+  - din-v-18599
+  - hydroponics
+references:
+  - type: website
+    title: "Inwoovation Lab Interactive CEA Biophysics Calculators (43 Live Tools)"
+    url: "https://inwoovation.com/tools/"
+  - type: dataset
+    title: "Global Commercial Greenhouse, CEA & Agricultural Subsidies Database (20 Countries · 260 Verified Grants)"
+    url: "https://inwoovation.com/grants/"

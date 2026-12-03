@@ -1,0 +1,37 @@
+{
+  "name": "opencea-biophysics",
+  "version": "2.1.0",
+  "description": "Zero-dependency Controlled Environment Agriculture (CEA) biophysics, greenhouse thermodynamics, stratified thermal buffer storage, and hydroponic engineering calculation kernel (DIN V 18599, ASAE EP411, FAO-56, VDI 2035).",
+  "main": "js/biophysics_kernel.js",
+  "files": [
+    "js/biophysics_kernel.js",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff",
+    "codemeta.json"
+  ],
+  "scripts": {
+    "test": "python tests/test_parity_js_py.py"
+  },
+  "keywords": [
+    "controlled-environment-agriculture",
+    "vertical-farming",
+    "greenhouse-engineering",
+    "vpd",
+    "vapor-pressure-deficit",
+    "dli",
+    "mollier-psychrometrics",
+    "stratified-thermal-storage",
+    "richardson-number",
+    "din-v-18599",
+    "hydroponics",
+    "fertigation"
+  ],
+  "author": "Inwoo Hwang <https://inwoovation.com>",
+  "license": "MIT",
+  "homepage": "https://inwoovation.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vmffkxhs2362-svg/opencea-biophysics.git"
+  }
+}

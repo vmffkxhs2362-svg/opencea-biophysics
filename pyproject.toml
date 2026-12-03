@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opencea-biophysics"
+version = "2.1.0"
+description = "Zero-dependency Python & JavaScript biophysical calculation kernel for greenhouse HVAC psychrometrics, DIN V 18599 heating load, stratified thermal buffer tanks (Richardson stability), DLI photobiology, and closed-loop fertigation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Inwoo Hwang" }
+]
+keywords = [
+  "greenhouse",
+  "vertical-farming",
+  "cea",
+  "vpd",
+  "dli",
+  "psychrometrics",
+  "mollier",
+  "thermal-storage",
+  "richardson-number",
+  "hydroponics"
+]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+
+[project.urls]
+Homepage = "https://inwoovation.com/tools/"
+Repository = "https://github.com/vmffkxhs2362-svg/opencea-biophysics"
+"Interactive Calculators" = "https://inwoovation.com/tools/"
+"Global Greenhouse Grants Hub" = "https://inwoovation.com/grants/"
+"VenloCAD 3D" = "https://inwoovation.com/tools/venlocad-3d.html"
+"Engineering Monographs" = "https://inwoovation.com/guides.html"
+
+[tool.setuptools.packages.find]
+where = ["src"]

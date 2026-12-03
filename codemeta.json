@@ -1,0 +1,56 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "OpenCEA Biophysics Kernel",
+  "version": "2.1.0",
+  "dateCreated": "2026-11-21",
+  "dateModified": "2026-12-03",
+  "datePublished": "2026-12-03",
+  "description": "Zero-dependency Python 3.10+ and JavaScript (UMD) deterministic biophysical calculation kernel for greenhouse HVAC psychrometrics, DIN V 18599 heating load, stratified hot-water buffer tanks (Richardson stability), DLI photobiology, LED efficacy, CO2 enrichment, and closed-loop fertigation.",
+  "license": "https://spdx.org/licenses/MIT",
+  "url": "https://inwoovation.com/tools/",
+  "codeRepository": "https://github.com/vmffkxhs2362-svg/opencea-biophysics",
+  "applicationCategory": "Scientific/Engineering; Agricultural Engineering",
+  "operatingSystem": "Cross-platform (Linux, macOS, Windows, Browser)",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript"
+  ],
+  "runtimePlatform": [
+    "Python >= 3.10",
+    "Node.js >= 18",
+    "Web Browser (UMD / ES2020)"
+  ],
+  "softwareRequirements": [
+    "Zero external runtime dependencies"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Inwoo",
+      "familyName": "Hwang",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com/"
+      }
+    }
+  ],
+  "keywords": [
+    "controlled-environment-agriculture",
+    "vertical-farming",
+    "greenhouse-engineering",
+    "vapor-pressure-deficit",
+    "daily-light-integral",
+    "mollier-psychrometrics",
+    "stratified-thermal-storage",
+    "richardson-number",
+    "din-v-18599",
+    "hydroponics",
+    "fertigation"
+  ],
+  "referencePublication": [
+    "https://inwoovation.com/guides.html",
+    "https://inwoovation.com/grants/"
+  ]
+}
